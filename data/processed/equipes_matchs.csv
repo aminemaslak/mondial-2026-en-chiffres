@@ -1,0 +1,209 @@
+match_id,numero,date,phase,prolongation,tirs_au_but,equipe_id,equipe,adversaire_id,adversaire,buts_pour,buts_contre,resultat,tirs,tirs_cadres,xg,possession_pct,passes,passes_reussies,progressions,lignes_cassees,centres,receptions_dernier_tiers,pressions,pressions_directes,ballons_recuperes,seconds_ballons,distance_km,sprint_km,xg_contre,tirs_contre
+2026-M001-MEX-RSA,1,2026-06-11,Phase de groupes,False,False,RSA,Afrique du Sud,MEX,Mexique,0,2,Défaite,3,2,0.1,36.1,351,290,8,57,8,36,306,45,32,45,97.1,5.1,1.78,16
+2026-M001-MEX-RSA,1,2026-06-11,Phase de groupes,False,False,MEX,Mexique,RSA,Afrique du Sud,2,0,Victoire,16,4,1.78,57.1,547,495,23,105,13,117,170,26,31,56,107.3,5.3,0.1,3
+2026-M002-KOR-CZE,2,2026-06-11,Phase de groupes,False,False,KOR,Corée du Sud,CZE,Tchéquie,2,1,Victoire,15,6,1.77,55.8,542,483,27,92,17,125,147,22,30,49,111.8,5.4,0.64,7
+2026-M002-KOR-CZE,2,2026-06-11,Phase de groupes,False,False,CZE,Tchéquie,KOR,Corée du Sud,1,2,Défaite,7,4,0.64,34.2,327,241,10,54,15,77,301,54,40,78,117.6,6.0,1.77,15
+2026-M003-CAN-BIH,3,2026-06-12,Phase de groupes,False,False,BIH,Bosnie-Herzégovine,CAN,Canada,1,1,Nul,8,3,0.76,29.9,279,186,22,61,8,51,203,35,51,79,109.5,5.2,1.49,13
+2026-M003-CAN-BIH,3,2026-06-12,Phase de groupes,False,False,CAN,Canada,BIH,Bosnie-Herzégovine,1,1,Nul,13,4,1.49,52.8,412,316,30,84,30,143,160,38,50,94,111.3,5.8,0.76,8
+2026-M004-USA-PAR,4,2026-06-12,Phase de groupes,False,False,PAR,Paraguay,USA,États-Unis,1,4,Défaite,9,1,0.6,28.7,316,234,17,53,5,31,360,75,49,55,114.3,6.1,1.88,16
+2026-M004-USA-PAR,4,2026-06-12,Phase de groupes,False,False,USA,États-Unis,PAR,Paraguay,4,1,Victoire,16,6,1.88,59.5,602,520,52,129,23,201,204,39,50,101,119.9,6.2,0.6,9
+2026-M005-HAI-SCO,5,2026-06-13,Phase de groupes,False,False,HAI,Haïti,SCO,Écosse,0,1,Défaite,15,2,0.7,51.6,431,378,24,84,26,116,185,35,29,53,113.7,5.9,0.91,9
+2026-M005-HAI-SCO,5,2026-06-13,Phase de groupes,False,False,SCO,Écosse,HAI,Haïti,1,0,Victoire,9,2,0.91,40.5,397,324,21,86,16,77,230,39,35,52,117.6,5.9,0.7,15
+2026-M006-AUS-TUR,6,2026-06-13,Phase de groupes,False,False,AUS,Australie,TUR,Turquie,2,0,Victoire,9,4,0.99,27.0,293,224,22,56,14,68,384,57,35,62,116.6,5.6,1.66,30
+2026-M006-AUS-TUR,6,2026-06-13,Phase de groupes,False,False,TUR,Turquie,AUS,Australie,0,2,Défaite,30,7,1.66,62.9,722,663,38,132,28,348,170,31,30,87,112.5,5.1,0.99,9
+2026-M007-BRA-MAR,7,2026-06-13,Phase de groupes,False,False,BRA,Brésil,MAR,Maroc,1,1,Nul,12,5,0.99,46.7,514,457,30,89,19,100,315,54,41,56,113.7,6.8,1.33,14
+2026-M007-BRA-MAR,7,2026-06-13,Phase de groupes,False,False,MAR,Maroc,BRA,Brésil,1,1,Nul,14,3,1.33,45.2,503,431,49,81,14,149,285,41,50,79,114.9,6.5,0.99,12
+2026-M008-QAT-SUI,8,2026-06-13,Phase de groupes,False,False,QAT,Qatar,SUI,Suisse,1,1,Nul,6,3,0.52,28.8,289,213,13,58,8,41,294,42,36,53,109.2,4.8,3.14,26
+2026-M008-QAT-SUI,8,2026-06-13,Phase de groupes,False,False,SUI,Suisse,QAT,Qatar,1,1,Nul,26,7,3.14,58.7,591,542,31,122,34,245,165,33,42,70,109.4,5.6,0.52,6
+2026-M009-CIV-ECU,9,2026-06-14,Phase de groupes,False,False,CIV,Côte d'Ivoire,ECU,Équateur,1,0,Victoire,15,4,1.88,41.9,471,413,39,113,15,120,288,31,44,63,109.6,5.8,1.36,12
+2026-M009-CIV-ECU,9,2026-06-14,Phase de groupes,False,False,ECU,Équateur,CIV,Côte d'Ivoire,0,1,Défaite,12,1,1.36,49.9,513,438,16,106,14,97,280,61,49,60,108.4,5.7,1.88,15
+2026-M010-GER-CUW,10,2026-06-14,Phase de groupes,False,False,GER,Allemagne,CUW,Curaçao,7,1,Victoire,26,12,4.17,57.8,641,569,32,125,20,252,227,55,46,82,116.2,6.3,0.4,8
+2026-M010-GER-CUW,10,2026-06-14,Phase de groupes,False,False,CUW,Curaçao,GER,Allemagne,1,7,Défaite,8,2,0.4,35.3,362,291,34,72,5,61,339,48,43,58,103.5,5.0,4.17,26
+2026-M011-NED-JPN,11,2026-06-14,Phase de groupes,False,False,JPN,Japon,NED,Pays-Bas,2,2,Nul,9,2,0.34,37.4,356,302,21,72,24,120,316,46,28,50,109.4,5.1,0.63,10
+2026-M011-NED-JPN,11,2026-06-14,Phase de groupes,False,False,NED,Pays-Bas,JPN,Japon,2,2,Nul,10,6,0.63,54.9,529,473,23,88,23,156,194,30,33,49,102.9,4.6,0.34,9
+2026-M012-SWE-TUN,12,2026-06-14,Phase de groupes,False,False,SWE,Suède,TUN,Tunisie,5,1,Victoire,13,7,2.09,47.4,356,290,26,71,12,103,172,44,42,69,111.3,5.1,0.34,6
+2026-M012-SWE-TUN,12,2026-06-14,Phase de groupes,False,False,TUN,Tunisie,SWE,Suède,1,5,Défaite,6,2,0.34,42.7,370,299,19,76,13,84,223,45,41,67,109.7,5.9,2.09,13
+2026-M013-KSA-URU,13,2026-06-15,Phase de groupes,False,False,KSA,Arabie saoudite,URU,Uruguay,1,1,Nul,7,3,1.06,27.1,331,243,13,54,6,60,318,40,44,58,109.5,4.7,1.5,27
+2026-M013-KSA-URU,13,2026-06-15,Phase de groupes,False,False,URU,Uruguay,KSA,Arabie saoudite,1,1,Nul,27,10,1.5,63.3,623,566,32,128,42,222,157,23,39,67,110.9,5.2,1.06,7
+2026-M014-ESP-CPV,14,2026-06-15,Phase de groupes,False,False,CPV,Cap-Vert,ESP,Espagne,0,0,Nul,6,1,0.13,25.4,306,227,23,57,3,17,398,44,47,54,112.4,4.2,2.26,27
+2026-M014-ESP-CPV,14,2026-06-15,Phase de groupes,False,False,ESP,Espagne,CPV,Cap-Vert,0,0,Nul,27,7,2.26,65.7,811,755,23,144,39,426,200,37,53,83,115.5,5.0,0.13,6
+2026-M015-IRN-NZL,15,2026-06-15,Phase de groupes,False,False,IRN,Iran,NZL,Nouvelle-Zélande,2,2,Nul,17,4,1.85,43.3,417,333,31,75,18,98,253,54,46,83,113.0,6.1,1.47,14
+2026-M015-IRN-NZL,15,2026-06-15,Phase de groupes,False,False,NZL,Nouvelle-Zélande,IRN,Iran,2,2,Nul,14,8,1.47,45.3,448,378,22,89,11,104,234,42,47,67,112.9,6.6,1.85,17
+2026-M016-BEL-EGY,16,2026-06-15,Phase de groupes,False,False,BEL,Belgique,EGY,Égypte,1,1,Nul,15,4,1.07,45.5,476,415,36,106,15,181,227,44,41,70,113.3,6.3,0.73,14
+2026-M016-BEL-EGY,16,2026-06-15,Phase de groupes,False,False,EGY,Égypte,BEL,Belgique,1,1,Nul,14,3,0.73,38.1,411,339,22,78,17,96,258,68,52,66,111.3,6.2,1.07,15
+2026-M017-FRA-SEN,17,2026-06-16,Phase de groupes,False,False,FRA,France,SEN,Sénégal,3,1,Victoire,11,8,1.62,49.4,584,516,37,118,9,99,277,49,54,67,120.2,7.0,0.39,6
+2026-M017-FRA-SEN,17,2026-06-16,Phase de groupes,False,False,SEN,Sénégal,FRA,France,1,3,Défaite,6,2,0.39,44.5,521,453,28,101,11,78,308,44,39,64,116.7,6.2,1.62,11
+2026-M018-IRQ-NOR,18,2026-06-16,Phase de groupes,False,False,IRQ,Irak,NOR,Norvège,1,4,Défaite,11,1,1.2,34.7,347,286,24,70,9,72,288,64,42,52,111.7,5.6,2.41,11
+2026-M018-IRQ-NOR,18,2026-06-16,Phase de groupes,False,False,NOR,Norvège,IRQ,Irak,4,1,Victoire,11,5,2.41,57.2,548,493,34,116,17,101,173,34,31,52,116.3,5.3,1.2,11
+2026-M019-ARG-ALG,19,2026-06-16,Phase de groupes,False,False,ALG,Algérie,ARG,Argentine,0,3,Défaite,7,1,0.41,50.8,634,578,40,115,8,160,332,37,40,59,109.3,5.2,1.58,10
+2026-M019-ARG-ALG,19,2026-06-16,Phase de groupes,False,False,ARG,Argentine,ALG,Algérie,3,0,Victoire,10,6,1.58,44.6,578,517,18,102,5,68,288,57,46,50,108.4,4.4,0.41,7
+2026-M020-AUT-JOR,20,2026-06-16,Phase de groupes,False,False,AUT,Autriche,JOR,Jordanie,3,1,Victoire,10,4,1.93,53.3,587,499,35,112,17,132,206,44,54,83,120.4,6.7,0.53,11
+2026-M020-AUT-JOR,20,2026-06-16,Phase de groupes,False,False,JOR,Jordanie,AUT,Autriche,1,3,Défaite,11,3,0.53,33.0,344,254,23,64,15,91,322,42,55,85,119.2,6.7,1.93,10
+2026-M021-GHA-PAN,21,2026-06-17,Phase de groupes,False,False,GHA,Ghana,PAN,Panama,1,0,Victoire,7,2,0.98,35.6,362,304,36,70,17,66,294,60,49,70,119.0,6.2,0.77,11
+2026-M021-GHA-PAN,21,2026-06-17,Phase de groupes,False,False,PAN,Panama,GHA,Ghana,0,1,Défaite,11,4,0.77,55.5,597,526,22,105,21,114,201,62,48,75,117.3,5.7,0.98,7
+2026-M022-ENG-CRO,22,2026-06-17,Phase de groupes,False,False,ENG,Angleterre,CRO,Croatie,4,2,Victoire,22,11,3.33,49.0,482,421,23,82,15,78,262,38,36,63,117.0,6.6,0.82,10
+2026-M022-ENG-CRO,22,2026-06-17,Phase de groupes,False,False,CRO,Croatie,ENG,Angleterre,2,4,Défaite,10,5,0.82,43.5,459,399,20,85,12,89,295,50,35,48,113.7,6.4,3.33,22
+2026-M023-POR-COD,23,2026-06-17,Phase de groupes,False,False,POR,Portugal,COD,RD Congo,1,1,Nul,7,1,0.57,68.9,804,740,27,146,23,222,183,24,29,70,109.8,5.7,0.54,8
+2026-M023-POR-COD,23,2026-06-17,Phase de groupes,False,False,COD,RD Congo,POR,Portugal,1,1,Nul,8,2,0.54,25.3,268,214,24,60,10,62,407,41,42,46,112.4,6.0,0.57,7
+2026-M024-UZB-COL,24,2026-06-17,Phase de groupes,False,False,COL,Colombie,UZB,Ouzbékistan,3,1,Victoire,15,4,1.16,56.7,534,469,23,72,18,110,160,32,31,60,108.7,4.7,1.11,8
+2026-M024-UZB-COL,24,2026-06-17,Phase de groupes,False,False,UZB,Ouzbékistan,COL,Colombie,1,3,Défaite,8,2,1.11,33.9,334,267,20,70,11,64,264,36,32,40,112.0,4.5,1.16,15
+2026-M025-CZE-RSA,25,2026-06-18,Phase de groupes,False,False,RSA,Afrique du Sud,CZE,Tchéquie,1,1,Nul,17,4,1.34,60.3,584,518,20,114,16,126,233,41,44,66,112.0,5.9,1.36,14
+2026-M025-CZE-RSA,25,2026-06-18,Phase de groupes,False,False,CZE,Tchéquie,RSA,Afrique du Sud,1,1,Nul,14,3,1.36,32.4,352,279,22,87,15,73,343,40,41,64,119.6,6.6,1.34,17
+2026-M026-SUI-BIH,26,2026-06-18,Phase de groupes,False,False,BIH,Bosnie-Herzégovine,SUI,Suisse,1,4,Défaite,5,3,0.3,34.1,359,289,24,69,14,61,339,48,42,62,113.1,5.6,1.85,13
+2026-M026-SUI-BIH,26,2026-06-18,Phase de groupes,False,False,SUI,Suisse,BIH,Bosnie-Herzégovine,4,1,Victoire,13,7,1.85,57.8,601,531,24,115,24,166,234,40,46,70,114.9,5.8,0.3,5
+2026-M027-CAN-QAT,27,2026-06-18,Phase de groupes,False,False,CAN,Canada,QAT,Qatar,6,0,Victoire,33,11,3.9,65.8,575,535,16,131,61,416,107,27,31,89,111.2,5.7,0.2,2
+2026-M027-CAN-QAT,27,2026-06-18,Phase de groupes,False,False,QAT,Qatar,CAN,Canada,0,6,Défaite,2,0,0.2,20.5,166,107,7,23,2,11,274,43,23,34,90.8,3.7,3.9,33
+2026-M028-MEX-KOR,28,2026-06-18,Phase de groupes,False,False,KOR,Corée du Sud,MEX,Mexique,0,1,Défaite,9,2,0.87,51.8,593,510,16,75,8,84,217,37,48,62,112.1,5.3,0.34,8
+2026-M028-MEX-KOR,28,2026-06-18,Phase de groupes,False,False,MEX,Mexique,KOR,Corée du Sud,1,0,Victoire,8,4,0.34,40.8,432,360,18,76,5,56,265,39,46,69,116.5,5.3,0.87,9
+2026-M029-BRA-HAI,29,2026-06-19,Phase de groupes,False,False,BRA,Brésil,HAI,Haïti,3,0,Victoire,7,4,1.42,49.0,551,484,21,105,11,84,195,32,39,50,113.6,5.9,0.26,7
+2026-M029-BRA-HAI,29,2026-06-19,Phase de groupes,False,False,HAI,Haïti,BRA,Brésil,0,3,Défaite,7,3,0.26,43.2,402,338,29,84,13,88,294,58,34,63,112.8,6.1,1.42,7
+2026-M030-SCO-MAR,30,2026-06-19,Phase de groupes,False,False,MAR,Maroc,SCO,Écosse,1,0,Victoire,12,2,0.8,54.8,676,612,32,83,13,99,260,56,40,61,115.4,6.4,0.74,6
+2026-M030-SCO-MAR,30,2026-06-19,Phase de groupes,False,False,SCO,Écosse,MAR,Maroc,0,1,Défaite,6,0,0.74,39.1,460,403,26,87,13,77,304,36,39,49,117.8,5.9,0.8,12
+2026-M031-TUR-PAR,31,2026-06-19,Phase de groupes,False,False,PAR,Paraguay,TUR,Turquie,1,0,Victoire,7,2,0.36,19.2,171,92,17,45,9,40,367,69,50,61,117.0,6.3,2.13,32
+2026-M031-TUR-PAR,31,2026-06-19,Phase de groupes,False,False,TUR,Turquie,PAR,Paraguay,0,1,Défaite,32,5,2.13,67.7,666,594,43,153,45,319,101,36,41,92,123.3,5.4,0.36,7
+2026-M032-USA-AUS,32,2026-06-19,Phase de groupes,False,False,AUS,Australie,USA,États-Unis,0,2,Défaite,5,2,0.31,30.3,308,238,31,71,20,89,262,40,40,70,112.8,6.2,1.58,10
+2026-M032-USA-AUS,32,2026-06-19,Phase de groupes,False,False,USA,États-Unis,AUS,Australie,2,0,Victoire,10,2,1.58,56.0,531,465,33,95,15,126,167,50,39,65,111.1,5.5,0.31,5
+2026-M033-GER-CIV,33,2026-06-20,Phase de groupes,False,False,GER,Allemagne,CIV,Côte d'Ivoire,2,1,Victoire,16,7,2.47,49.5,634,578,28,133,20,215,293,59,47,69,125.8,7.6,1.27,9
+2026-M033-GER-CIV,33,2026-06-20,Phase de groupes,False,False,CIV,Côte d'Ivoire,GER,Allemagne,1,2,Défaite,9,2,1.27,41.2,449,387,50,92,12,92,316,57,43,60,113.1,5.3,2.47,16
+2026-M034-ECU-CUW,34,2026-06-20,Phase de groupes,False,False,CUW,Curaçao,ECU,Équateur,0,0,Nul,10,3,0.63,23.4,237,167,31,59,1,50,345,50,35,60,106.1,5.2,2.76,27
+2026-M034-ECU-CUW,34,2026-06-20,Phase de groupes,False,False,ECU,Équateur,CUW,Curaçao,0,0,Nul,27,15,2.76,65.8,663,601,41,125,33,238,155,49,43,92,103.7,5.4,0.63,10
+2026-M035-NED-SWE,35,2026-06-20,Phase de groupes,False,False,NED,Pays-Bas,SWE,Suède,5,1,Victoire,10,7,2.25,48.2,447,398,25,96,19,97,232,38,47,54,108.4,5.5,1.3,16
+2026-M035-NED-SWE,35,2026-06-20,Phase de groupes,False,False,SWE,Suède,NED,Pays-Bas,1,5,Défaite,16,8,1.3,43.3,438,377,20,100,23,118,228,38,37,53,110.1,5.7,2.25,10
+2026-M036-TUN-JPN,36,2026-06-20,Phase de groupes,False,False,JPN,Japon,TUN,Tunisie,4,0,Victoire,10,4,1.36,55.1,593,535,17,85,12,119,219,50,35,52,112.2,5.3,0.02,2
+2026-M036-TUN-JPN,36,2026-06-20,Phase de groupes,False,False,TUN,Tunisie,JPN,Japon,0,4,Défaite,2,0,0.02,36.4,376,305,13,58,9,55,233,35,34,45,112.4,5.5,1.36,10
+2026-M037-URU-CPV,37,2026-06-21,Phase de groupes,False,False,CPV,Cap-Vert,URU,Uruguay,2,2,Nul,12,4,0.54,33.4,293,218,29,62,8,47,233,39,46,61,107.4,4.7,2.23,17
+2026-M037-URU-CPV,37,2026-06-21,Phase de groupes,False,False,URU,Uruguay,CPV,Cap-Vert,2,2,Nul,17,2,2.23,54.9,517,444,31,92,27,183,198,43,41,78,112.8,6.7,0.54,12
+2026-M038-ESP-KSA,38,2026-06-21,Phase de groupes,False,False,KSA,Arabie saoudite,ESP,Espagne,0,4,Défaite,3,2,0.11,30.0,389,309,19,77,4,63,413,34,42,54,115.0,6.7,3.2,22
+2026-M038-ESP-KSA,38,2026-06-21,Phase de groupes,False,False,ESP,Espagne,KSA,Arabie saoudite,4,0,Victoire,22,8,3.2,63.2,743,688,25,159,28,259,214,30,44,87,115.5,5.9,0.11,3
+2026-M039-BEL-IRN,39,2026-06-21,Phase de groupes,False,False,BEL,Belgique,IRN,Iran,0,0,Nul,23,7,1.48,59.2,637,562,33,120,35,267,121,13,45,90,111.7,5.2,0.48,7
+2026-M039-BEL-IRN,39,2026-06-21,Phase de groupes,False,False,IRN,Iran,BEL,Belgique,0,0,Nul,7,3,0.48,30.2,275,201,9,40,11,46,343,49,43,59,112.6,5.2,1.48,23
+2026-M040-NZL-EGY,40,2026-06-21,Phase de groupes,False,False,NZL,Nouvelle-Zélande,EGY,Égypte,1,3,Défaite,11,5,0.71,39.4,437,355,23,85,13,80,289,47,39,76,118.5,6.8,2.1,19
+2026-M040-NZL-EGY,40,2026-06-21,Phase de groupes,False,False,EGY,Égypte,NZL,Nouvelle-Zélande,3,1,Victoire,19,7,2.1,50.3,544,486,17,110,20,167,249,45,51,72,118.3,7.1,0.71,11
+2026-M041-NOR-SEN,41,2026-06-22,Phase de groupes,False,False,NOR,Norvège,SEN,Sénégal,3,2,Victoire,13,7,1.5,40.1,361,295,19,68,11,87,224,33,32,55,120.3,6.5,2.05,16
+2026-M041-NOR-SEN,41,2026-06-22,Phase de groupes,False,False,SEN,Sénégal,NOR,Norvège,2,3,Défaite,16,4,2.05,51.4,504,447,27,99,23,181,233,41,36,74,111.2,6.1,1.5,13
+2026-M042-FRA-IRQ,42,2026-06-22,Phase de groupes,False,False,FRA,France,IRQ,Irak,3,0,Victoire,19,5,2.3,49.0,604,553,38,117,19,246,257,35,42,79,107.7,4.7,0.7,4
+2026-M042-FRA-IRQ,42,2026-06-22,Phase de groupes,False,False,IRQ,Irak,FRA,France,0,3,Défaite,4,0,0.7,44.3,502,431,26,89,10,50,304,43,37,55,112.1,4.5,2.3,19
+2026-M043-ARG-AUT,43,2026-06-22,Phase de groupes,False,False,ARG,Argentine,AUT,Autriche,2,0,Victoire,12,5,2.45,48.2,564,509,14,87,6,103,229,35,41,53,104.4,4.5,0.63,6
+2026-M043-ARG-AUT,43,2026-06-22,Phase de groupes,False,False,AUT,Autriche,ARG,Argentine,0,2,Défaite,6,1,0.63,43.5,475,416,18,91,18,146,299,48,31,65,107.8,4.9,2.45,12
+2026-M044-JOR-ALG,44,2026-06-22,Phase de groupes,False,False,ALG,Algérie,JOR,Jordanie,2,1,Victoire,17,8,2.05,62.2,661,590,39,99,20,182,199,48,55,85,116.3,6.6,0.38,8
+2026-M044-JOR-ALG,44,2026-06-22,Phase de groupes,False,False,JOR,Jordanie,ALG,Algérie,1,2,Défaite,8,4,0.38,27.7,270,201,29,71,7,49,355,76,47,67,117.5,5.9,2.05,17
+2026-M045-ENG-GHA,45,2026-06-23,Phase de groupes,False,False,ENG,Angleterre,GHA,Ghana,0,0,Nul,19,3,1.78,72.4,652,605,31,106,32,218,105,39,25,65,108.3,5.1,0.34,2
+2026-M045-ENG-GHA,45,2026-06-23,Phase de groupes,False,False,GHA,Ghana,ENG,Angleterre,0,0,Nul,2,0,0.34,20.0,179,128,11,36,5,24,298,50,31,32,105.9,4.3,1.78,19
+2026-M046-PAN-CRO,46,2026-06-23,Phase de groupes,False,False,CRO,Croatie,PAN,Panama,1,0,Victoire,6,2,0.82,52.5,518,445,19,75,18,96,236,51,47,65,110.0,6.9,0.69,8
+2026-M046-PAN-CRO,46,2026-06-23,Phase de groupes,False,False,PAN,Panama,CRO,Croatie,0,1,Défaite,8,1,0.69,37.2,356,282,24,80,27,97,269,58,44,81,108.2,5.8,0.82,6
+2026-M047-POR-GHA,47,2026-06-23,Phase de groupes,False,False,UZB,Ouzbékistan,POR,Portugal,0,5,Défaite,7,2,0.44,34.0,347,278,21,63,8,63,338,44,49,61,109.6,6.5,2.03,17
+2026-M047-POR-GHA,47,2026-06-23,Phase de groupes,False,False,POR,Portugal,UZB,Ouzbékistan,5,0,Victoire,17,9,2.03,56.1,639,577,43,135,24,179,197,43,37,67,110.2,6.0,0.44,7
+2026-M048-COL-COD,48,2026-06-23,Phase de groupes,False,False,COL,Colombie,COD,RD Congo,1,0,Victoire,20,9,1.57,58.5,548,475,14,94,14,146,155,31,40,64,104.0,5.0,0.42,7
+2026-M048-COL-COD,48,2026-06-23,Phase de groupes,False,False,COD,RD Congo,COL,Colombie,0,1,Défaite,7,1,0.42,32.9,315,236,10,51,13,56,300,47,40,59,106.0,5.1,1.57,20
+2026-M049-SCO-BRA,49,2026-06-24,Phase de groupes,False,False,BRA,Brésil,SCO,Écosse,3,0,Victoire,21,9,3.78,51.1,615,571,20,108,13,139,227,24,28,53,110.7,4.2,0.69,14
+2026-M049-SCO-BRA,49,2026-06-24,Phase de groupes,False,False,SCO,Écosse,BRA,Brésil,0,3,Défaite,14,5,0.69,43.0,520,466,15,99,24,96,241,34,33,49,113.2,4.4,3.78,21
+2026-M050-MAR-HAI,50,2026-06-24,Phase de groupes,False,False,HAI,Haïti,MAR,Maroc,2,4,Défaite,9,2,0.67,31.5,265,212,32,49,3,40,331,50,50,59,107.5,5.9,2.12,22
+2026-M050-MAR-HAI,50,2026-06-24,Phase de groupes,False,False,MAR,Maroc,HAI,Haïti,4,2,Victoire,22,11,2.12,60.1,557,495,39,124,31,157,172,57,38,64,111.2,6.8,0.67,9
+2026-M051-SUI-CAN,51,2026-06-24,Phase de groupes,False,False,CAN,Canada,SUI,Suisse,1,2,Défaite,13,7,1.61,40.1,353,275,21,87,26,103,299,44,50,64,114.6,7.1,1.68,6
+2026-M051-SUI-CAN,51,2026-06-24,Phase de groupes,False,False,SUI,Suisse,CAN,Canada,2,1,Victoire,6,4,1.68,48.8,471,389,16,95,8,55,216,50,49,53,109.9,5.2,1.61,13
+2026-M052-BIH-QAT,52,2026-06-24,Phase de groupes,False,False,BIH,Bosnie-Herzégovine,QAT,Qatar,3,1,Victoire,14,5,0.77,48.7,521,461,29,99,25,92,248,41,43,59,113.8,5.5,1.17,9
+2026-M052-BIH-QAT,52,2026-06-24,Phase de groupes,False,False,QAT,Qatar,BIH,Bosnie-Herzégovine,1,3,Défaite,9,3,1.17,42.6,457,388,13,90,18,94,264,37,42,55,110.0,5.4,0.77,14
+2026-M053-CZE-MEX,53,2026-06-24,Phase de groupes,False,False,MEX,Mexique,CZE,Tchéquie,3,0,Victoire,11,5,2.1,46.5,394,340,14,71,14,109,233,23,35,51,114.7,5.5,0.44,13
+2026-M053-CZE-MEX,53,2026-06-24,Phase de groupes,False,False,CZE,Tchéquie,MEX,Mexique,0,3,Défaite,13,1,0.44,44.7,423,352,18,82,20,80,213,27,38,66,111.6,5.3,2.1,11
+2026-M054-RSA-KOR,54,2026-06-24,Phase de groupes,False,False,RSA,Afrique du Sud,KOR,Corée du Sud,1,0,Victoire,13,4,0.89,30.3,345,279,21,69,7,53,321,37,40,68,111.8,5.4,0.74,8
+2026-M054-RSA-KOR,54,2026-06-24,Phase de groupes,False,False,KOR,Corée du Sud,RSA,Afrique du Sud,0,1,Défaite,8,3,0.74,60.9,718,657,15,114,39,187,199,27,28,63,111.0,5.4,0.89,13
+2026-M055-CUW-CIV,55,2026-06-25,Phase de groupes,False,False,CUW,Curaçao,CIV,Côte d'Ivoire,0,2,Défaite,11,2,0.66,37.9,369,312,27,78,15,69,299,62,43,57,106.2,5.5,0.93,7
+2026-M055-CUW-CIV,55,2026-06-25,Phase de groupes,False,False,CIV,Côte d'Ivoire,CUW,Curaçao,2,0,Victoire,7,3,0.93,55.2,644,574,26,116,18,131,201,43,44,65,106.4,5.3,0.66,11
+2026-M056-ECU-GER,56,2026-06-25,Phase de groupes,False,False,GER,Allemagne,ECU,Équateur,1,2,Défaite,11,3,0.74,51.2,612,537,25,114,16,146,231,41,51,85,114.5,6.3,1.29,7
+2026-M056-ECU-GER,56,2026-06-25,Phase de groupes,False,False,ECU,Équateur,GER,Allemagne,2,1,Victoire,7,3,1.29,39.2,389,325,24,61,14,93,299,58,49,66,109.8,6.1,0.74,11
+2026-M057-JPN-SWE,57,2026-06-25,Phase de groupes,False,False,JPN,Japon,SWE,Suède,1,1,Nul,8,3,1.22,44.7,454,381,16,79,14,95,221,47,42,62,110.2,5.3,0.56,11
+2026-M057-JPN-SWE,57,2026-06-25,Phase de groupes,False,False,SWE,Suède,JPN,Japon,1,1,Nul,11,5,0.56,44.6,410,330,18,72,16,111,201,26,37,74,111.1,5.1,1.22,8
+2026-M058-TUN-NED,58,2026-06-25,Phase de groupes,False,False,NED,Pays-Bas,TUN,Tunisie,3,1,Victoire,20,7,1.79,64.6,668,619,25,115,27,233,173,32,34,61,106.8,5.3,0.76,10
+2026-M058-TUN-NED,58,2026-06-25,Phase de groupes,False,False,TUN,Tunisie,NED,Pays-Bas,1,3,Défaite,10,4,0.76,27.5,265,208,15,56,13,54,346,51,34,40,111.1,5.1,1.79,20
+2026-M059-TUR-USA,59,2026-06-25,Phase de groupes,False,False,TUR,Turquie,USA,États-Unis,3,2,Victoire,8,2,1.71,42.5,456,353,24,88,11,106,219,56,50,75,115.0,5.8,1.78,18
+2026-M059-TUR-USA,59,2026-06-25,Phase de groupes,False,False,USA,États-Unis,TUR,Turquie,2,3,Défaite,18,7,1.78,48.0,495,424,19,91,20,111,267,50,47,61,127.6,7.7,1.71,8
+2026-M060-PAR-AUS,60,2026-06-25,Phase de groupes,False,False,AUS,Australie,PAR,Paraguay,0,0,Nul,12,5,0.7,46.2,526,446,30,86,13,109,210,33,43,93,116.4,5.6,0.29,7
+2026-M060-PAR-AUS,60,2026-06-25,Phase de groupes,False,False,PAR,Paraguay,AUS,Australie,0,0,Nul,7,2,0.29,42.2,418,345,18,49,7,62,284,62,51,64,113.1,5.5,0.7,12
+2026-M061-NOR-FRA,61,2026-06-26,Phase de groupes,False,False,FRA,France,NOR,Norvège,4,1,Victoire,18,9,1.05,51.2,549,492,28,98,16,184,234,45,43,68,109.1,5.6,1.45,10
+2026-M061-NOR-FRA,61,2026-06-26,Phase de groupes,False,False,NOR,Norvège,FRA,France,1,4,Défaite,10,5,1.45,41.0,449,367,24,75,9,96,297,43,38,64,113.5,6.0,1.05,18
+2026-M062-SEN-IRQ,62,2026-06-26,Phase de groupes,False,False,IRQ,Irak,SEN,Sénégal,0,5,Défaite,6,1,0.21,30.7,280,200,17,52,5,41,259,48,43,53,104.7,5.4,2.7,27
+2026-M062-SEN-IRQ,62,2026-06-26,Phase de groupes,False,False,SEN,Sénégal,IRQ,Irak,5,0,Victoire,27,11,2.7,58.6,585,523,40,107,29,240,162,23,38,71,111.9,6.1,0.21,6
+2026-M063-EGY-IRN,63,2026-06-26,Phase de groupes,False,False,IRN,Iran,EGY,Égypte,1,1,Nul,13,3,2.24,36.4,359,280,21,73,11,87,278,45,43,78,118.8,6.5,0.92,15
+2026-M063-EGY-IRN,63,2026-06-26,Phase de groupes,False,False,EGY,Égypte,IRN,Iran,1,1,Nul,15,3,0.92,53.7,588,525,30,97,16,123,169,30,52,76,117.2,5.9,2.24,13
+2026-M064-NZL-BEL,64,2026-06-26,Phase de groupes,False,False,BEL,Belgique,NZL,Nouvelle-Zélande,5,1,Victoire,35,10,3.99,50.1,530,475,38,118,25,203,249,32,44,82,119.8,6.9,0.3,6
+2026-M064-NZL-BEL,64,2026-06-26,Phase de groupes,False,False,NZL,Nouvelle-Zélande,BEL,Belgique,1,5,Défaite,6,2,0.3,40.5,450,379,17,82,13,77,321,51,32,50,117.6,6.9,3.99,35
+2026-M065-CPV-KSA,65,2026-06-26,Phase de groupes,False,False,KSA,Arabie saoudite,CPV,Cap-Vert,0,0,Nul,7,3,0.35,41.9,455,370,21,76,12,95,304,66,42,67,113.9,7.3,1.37,15
+2026-M065-CPV-KSA,65,2026-06-26,Phase de groupes,False,False,CPV,Cap-Vert,KSA,Arabie saoudite,0,0,Nul,15,2,1.37,48.0,465,402,36,113,21,133,206,34,53,83,115.5,6.2,0.35,7
+2026-M066-URU-ESP,66,2026-06-26,Phase de groupes,False,False,ESP,Espagne,URU,Uruguay,1,0,Victoire,6,1,1.12,57.1,637,570,37,134,15,89,215,35,49,65,111.2,5.1,0.22,5
+2026-M066-URU-ESP,66,2026-06-26,Phase de groupes,False,False,URU,Uruguay,ESP,Espagne,0,1,Défaite,5,1,0.22,33.4,305,241,24,68,18,94,390,64,53,67,113.8,6.5,1.12,6
+2026-M067-PAN-ENG,67,2026-06-27,Phase de groupes,False,False,ENG,Angleterre,PAN,Panama,2,0,Victoire,17,6,1.61,57.7,562,500,25,114,29,177,228,46,44,72,115.2,7.6,0.72,13
+2026-M067-PAN-ENG,67,2026-06-27,Phase de groupes,False,False,PAN,Panama,ENG,Angleterre,0,2,Défaite,13,2,0.72,33.1,306,231,22,84,10,48,283,55,55,57,111.3,6.2,1.61,17
+2026-M068-CRO-GHA,68,2026-06-27,Phase de groupes,False,False,CRO,Croatie,GHA,Ghana,2,1,Victoire,8,4,0.48,50.8,538,487,27,84,15,82,189,30,32,52,110.5,5.0,0.75,6
+2026-M068-CRO-GHA,68,2026-06-27,Phase de groupes,False,False,GHA,Ghana,CRO,Croatie,1,2,Défaite,6,1,0.75,43.1,466,411,27,50,11,60,271,36,40,47,106.4,5.0,0.48,8
+2026-M069-ALG-AUT,69,2026-06-27,Phase de groupes,False,False,ALG,Algérie,AUT,Autriche,3,3,Nul,12,5,1.54,60.7,775,723,26,96,4,137,218,30,39,47,105.2,4.3,1.06,10
+2026-M069-ALG-AUT,69,2026-06-27,Phase de groupes,False,False,AUT,Autriche,ALG,Algérie,3,3,Nul,10,3,1.06,33.9,405,355,10,70,13,93,305,40,24,56,113.3,4.6,1.54,12
+2026-M070-JOR-ARG,70,2026-06-27,Phase de groupes,False,False,ARG,Argentine,JOR,Jordanie,3,1,Victoire,13,4,2.52,67.6,824,762,25,130,10,144,184,39,42,48,105.9,4.7,0.96,5
+2026-M070-JOR-ARG,70,2026-06-27,Phase de groupes,False,False,JOR,Jordanie,ARG,Argentine,1,3,Défaite,5,1,0.96,27.7,300,239,30,66,9,61,471,48,37,44,110.6,4.9,2.52,13
+2026-M071-COL-POR,71,2026-06-27,Phase de groupes,False,False,COL,Colombie,POR,Portugal,0,0,Nul,24,7,1.85,51.9,547,491,20,114,16,178,218,23,36,60,103.0,5.0,0.97,13
+2026-M071-COL-POR,71,2026-06-27,Phase de groupes,False,False,POR,Portugal,COL,Colombie,0,0,Nul,13,2,0.97,41.4,456,421,32,99,14,121,303,29,37,38,104.0,4.8,1.85,24
+2026-M072-COD-UZB,72,2026-06-27,Phase de groupes,False,False,UZB,Ouzbékistan,COD,RD Congo,1,3,Défaite,3,1,0.16,37.0,378,283,16,80,14,90,342,62,54,74,115.8,5.6,2.11,19
+2026-M072-COD-UZB,72,2026-06-27,Phase de groupes,False,False,COD,RD Congo,UZB,Ouzbékistan,3,1,Victoire,19,5,2.11,53.0,495,419,41,106,25,131,191,31,54,93,115.1,5.5,0.16,3
+2026-M073-RSA-CAN,73,2026-06-28,16es de finale,False,False,RSA,Afrique du Sud,CAN,Canada,0,1,Défaite,6,1,0.16,55.8,575,486,25,97,5,60,221,43,42,80,108.2,6.5,1.33,12
+2026-M073-RSA-CAN,73,2026-06-28,16es de finale,False,False,CAN,Canada,RSA,Afrique du Sud,1,0,Victoire,12,7,1.33,35.6,390,314,29,80,14,112,344,62,49,82,117.0,7.9,0.16,6
+2026-M074-GER-PAR,74,2026-06-29,16es de finale,True,True,GER,Allemagne,PAR,Paraguay,1,1,Défaite,21,6,1.25,65.5,834,752,46,161,52,344,164,32,45,118,152.4,6.6,0.61,7
+2026-M074-GER-PAR,74,2026-06-29,16es de finale,True,True,PAR,Paraguay,GER,Allemagne,1,1,Victoire,7,3,0.61,23.7,264,166,28,51,20,69,410,69,59,71,143.8,6.1,1.25,21
+2026-M075-NED-MAR,75,2026-06-29,16es de finale,True,True,MAR,Maroc,NED,Pays-Bas,1,1,Victoire,11,5,1.3,61.4,891,813,26,94,19,167,244,64,52,75,139.5,6.5,0.33,6
+2026-M075-NED-MAR,75,2026-06-29,16es de finale,True,True,NED,Pays-Bas,MAR,Maroc,1,1,Défaite,6,2,0.33,31.1,395,307,19,62,10,68,340,43,51,79,137.6,5.2,1.3,11
+2026-M076-BRA-JPN,76,2026-06-29,16es de finale,False,False,BRA,Brésil,JPN,Japon,2,1,Victoire,19,7,2.12,61.6,715,652,23,118,30,250,200,35,40,74,110.0,4.9,0.26,5
+2026-M076-BRA-JPN,76,2026-06-29,16es de finale,False,False,JPN,Japon,BRA,Brésil,1,2,Défaite,5,2,0.26,30.3,330,279,12,72,12,81,362,48,34,47,114.9,5.3,2.12,19
+2026-M077-FRA-SWE,77,2026-06-30,16es de finale,False,False,FRA,France,SWE,Suède,3,0,Victoire,25,12,2.9,53.5,548,498,33,129,22,202,213,38,35,64,107.7,4.9,0.71,8
+2026-M077-FRA-SWE,77,2026-06-30,16es de finale,False,False,SWE,Suède,FRA,France,0,3,Défaite,8,3,0.71,38.0,365,296,16,71,11,99,258,42,34,56,107.3,4.6,2.9,25
+2026-M078-CIV-NOR,78,2026-06-30,16es de finale,False,False,CIV,Côte d'Ivoire,NOR,Norvège,1,2,Défaite,14,5,1.43,41.3,406,353,27,90,33,151,318,57,45,72,105.8,5.4,2.3,9
+2026-M078-CIV-NOR,78,2026-06-30,16es de finale,False,False,NOR,Norvège,CIV,Côte d'Ivoire,2,1,Victoire,9,4,2.3,50.2,492,442,36,103,15,126,216,42,31,51,114.5,6.2,1.43,14
+2026-M079-MEX-ECU,79,2026-06-30,16es de finale,False,False,MEX,Mexique,ECU,Équateur,2,0,Victoire,15,3,1.86,37.1,317,259,15,76,10,83,215,37,33,50,113.3,6.2,0.47,7
+2026-M079-MEX-ECU,79,2026-06-30,16es de finale,False,False,ECU,Équateur,MEX,Mexique,0,2,Défaite,7,1,0.47,52.9,420,353,23,69,27,112,191,37,35,59,105.0,5.6,1.86,15
+2026-M080-ENG-COD,80,2026-07-01,16es de finale,False,False,ENG,Angleterre,COD,RD Congo,2,1,Victoire,16,7,1.75,53.5,523,482,41,125,42,222,246,44,35,69,115.5,5.9,0.64,7
+2026-M080-ENG-COD,80,2026-07-01,16es de finale,False,False,COD,RD Congo,ENG,Angleterre,1,2,Défaite,7,2,0.64,37.9,392,326,31,91,16,75,336,60,36,48,114.0,5.7,1.75,16
+2026-M081-USA-BIH,81,2026-07-01,16es de finale,False,False,BIH,Bosnie-Herzégovine,USA,États-Unis,0,2,Défaite,10,3,0.21,47.7,459,381,16,52,12,81,208,33,32,57,117.1,5.9,0.8,8
+2026-M081-USA-BIH,81,2026-07-01,16es de finale,False,False,USA,États-Unis,BIH,Bosnie-Herzégovine,2,0,Victoire,8,2,0.8,44.0,425,362,31,82,19,88,206,38,43,62,117.0,5.9,0.21,10
+2026-M082-BEL-SEN,82,2026-07-01,16es de finale,True,False,BEL,Belgique,SEN,Sénégal,3,2,Victoire,19,5,1.74,48.3,695,607,26,109,27,161,351,44,45,93,160.5,8.5,2.09,19
+2026-M082-BEL-SEN,82,2026-07-01,16es de finale,True,False,SEN,Sénégal,BEL,Belgique,2,3,Défaite,19,5,2.09,42.9,638,555,33,137,27,181,352,62,52,70,152.9,7.3,1.74,19
+2026-M083-POR-CRO,83,2026-07-02,16es de finale,False,False,CRO,Croatie,POR,Portugal,1,2,Défaite,13,6,1.17,37.8,386,330,30,70,21,85,291,43,35,61,118.1,6.0,1.91,15
+2026-M083-POR-CRO,83,2026-07-02,16es de finale,False,False,POR,Portugal,CRO,Croatie,2,1,Victoire,15,3,1.91,55.3,588,538,32,90,21,134,257,38,42,56,116.6,6.0,1.17,13
+2026-M084-ESP-AUT,84,2026-07-02,16es de finale,False,False,AUT,Autriche,ESP,Espagne,0,3,Défaite,5,0,0.25,33.3,360,291,17,71,14,52,410,77,41,56,110.5,6.2,2.25,23
+2026-M084-ESP-AUT,84,2026-07-02,16es de finale,False,False,ESP,Espagne,AUT,Autriche,3,0,Victoire,23,10,2.25,59.2,643,589,42,142,25,188,203,29,51,68,112.4,6.6,0.25,5
+2026-M085-SUI-ALG,85,2026-07-02,16es de finale,False,False,ALG,Algérie,SUI,Suisse,0,2,Défaite,8,2,0.73,51.5,571,491,36,107,7,109,266,37,47,70,113.2,6.0,1.9,11
+2026-M085-SUI-ALG,85,2026-07-02,16es de finale,False,False,SUI,Suisse,ALG,Algérie,2,0,Victoire,11,5,1.9,40.7,451,371,37,88,18,86,283,51,56,69,115.4,5.6,0.73,8
+2026-M086-ARG-CPV,86,2026-07-03,16es de finale,True,False,ARG,Argentine,CPV,Cap-Vert,3,2,Victoire,22,12,2.73,59.2,862,800,33,152,19,262,289,51,51,77,140.6,6.2,0.52,16
+2026-M086-ARG-CPV,86,2026-07-03,16es de finale,True,False,CPV,Cap-Vert,ARG,Argentine,2,3,Défaite,16,5,0.52,34.1,491,425,29,100,19,100,415,49,45,69,141.2,5.7,2.73,22
+2026-M087-COL-GHA,87,2026-07-03,16es de finale,False,False,COL,Colombie,GHA,Ghana,1,0,Victoire,20,8,1.8,54.6,598,540,19,91,17,129,217,52,35,58,107.4,5.4,0.26,8
+2026-M087-COL-GHA,87,2026-07-03,16es de finale,False,False,GHA,Ghana,COL,Colombie,0,1,Défaite,8,0,0.26,38.6,390,329,29,77,15,74,297,37,36,72,105.6,5.2,1.8,20
+2026-M088-AUS-EGY,88,2026-07-03,16es de finale,True,True,AUS,Australie,EGY,Égypte,1,1,Défaite,16,2,0.74,35.4,520,428,31,115,23,145,373,32,56,105,148.1,6.5,1.23,14
+2026-M088-AUS-EGY,88,2026-07-03,16es de finale,True,True,EGY,Égypte,AUS,Australie,1,1,Victoire,14,4,1.23,53.0,729,638,23,113,22,176,304,56,42,74,142.4,6.2,0.74,16
+2026-M089-PAR-FRA,89,2026-07-04,8es de finale,False,False,FRA,France,PAR,Paraguay,1,0,Victoire,15,5,1.93,66.7,587,526,36,103,20,241,95,23,37,75,104.8,4.3,0.13,5
+2026-M089-PAR-FRA,89,2026-07-04,8es de finale,False,False,PAR,Paraguay,FRA,France,0,1,Défaite,5,0,0.13,22.5,191,108,13,37,6,22,268,56,40,65,104.4,4.6,1.93,15
+2026-M090-CAN-MAR,90,2026-07-04,8es de finale,False,False,CAN,Canada,MAR,Maroc,0,3,Défaite,10,3,0.68,37.5,368,282,21,79,27,120,273,57,48,80,116.2,6.9,0.85,5
+2026-M090-CAN-MAR,90,2026-07-04,8es de finale,False,False,MAR,Maroc,CAN,Canada,3,0,Victoire,5,4,0.85,50.7,499,420,29,72,6,44,189,41,46,68,108.8,5.7,0.68,10
+2026-M091-BRA-NOR,91,2026-07-05,8es de finale,False,False,BRA,Brésil,NOR,Norvège,1,2,Défaite,14,4,2.57,32.1,347,298,30,73,16,129,401,69,38,59,113.3,5.5,1.41,9
+2026-M091-BRA-NOR,91,2026-07-05,8es de finale,False,False,NOR,Norvège,BRA,Brésil,2,1,Victoire,9,5,1.41,60.7,683,627,28,125,17,178,185,23,28,68,120.5,5.4,2.57,14
+2026-M092-MEX-ENG,92,2026-07-05,8es de finale,False,False,ENG,Angleterre,MEX,Mexique,3,2,Victoire,6,5,2.12,31.5,254,204,17,53,8,43,243,36,28,48,106.7,3.9,2.01,20
+2026-M092-MEX-ENG,92,2026-07-05,8es de finale,False,False,MEX,Mexique,ENG,Angleterre,2,3,Défaite,20,5,2.01,59.4,485,448,20,103,49,206,182,52,33,62,112.0,4.7,2.12,6
+2026-M093-POR-ESP,93,2026-07-06,8es de finale,False,False,ESP,Espagne,POR,Portugal,1,0,Victoire,15,6,1.72,50.6,548,490,29,143,18,144,294,45,55,57,115.4,6.1,0.91,10
+2026-M093-POR-ESP,93,2026-07-06,8es de finale,False,False,POR,Portugal,ESP,Espagne,0,1,Défaite,10,2,0.91,41.7,459,378,36,102,12,101,342,27,43,63,112.8,5.3,1.72,15
+2026-M094-USA-BEL,94,2026-07-06,8es de finale,False,False,BEL,Belgique,USA,États-Unis,4,1,Victoire,15,7,1.99,40.0,423,340,26,79,19,94,295,57,48,90,117.9,6.0,0.33,7
+2026-M094-USA-BEL,94,2026-07-06,8es de finale,False,False,USA,États-Unis,BEL,Belgique,1,4,Défaite,7,2,0.33,51.2,553,483,28,126,13,123,232,39,41,68,119.2,5.9,1.99,15
+2026-M095-ARG-EGY,95,2026-07-07,8es de finale,False,False,ARG,Argentine,EGY,Égypte,3,2,Victoire,19,7,2.63,57.1,618,558,32,129,26,231,190,36,39,65,110.4,5.5,0.76,5
+2026-M095-ARG-EGY,95,2026-07-07,8es de finale,False,False,EGY,Égypte,ARG,Argentine,2,3,Défaite,5,2,0.76,34.4,382,316,35,80,8,54,380,39,27,39,115.9,5.7,2.63,19
+2026-M096-SUI-COL,96,2026-07-07,8es de finale,True,True,COL,Colombie,SUI,Suisse,0,0,Défaite,15,3,0.97,44.3,562,462,21,120,17,89,338,53,52,82,136.9,6.2,0.58,7
+2026-M096-SUI-COL,96,2026-07-07,8es de finale,True,True,SUI,Suisse,COL,Colombie,0,0,Victoire,7,2,0.58,48.3,641,561,26,126,16,123,316,60,49,68,140.7,6.6,0.97,15
+2026-M097-FRA-MAR,97,2026-07-09,Quarts de finale,False,False,FRA,France,MAR,Maroc,2,0,Victoire,22,8,3.52,46.5,497,450,43,104,13,163,263,31,38,51,108.6,5.3,0.16,5
+2026-M097-FRA-MAR,97,2026-07-09,Quarts de finale,False,False,MAR,Maroc,FRA,France,0,2,Défaite,5,1,0.16,46.6,539,469,32,76,16,92,286,42,36,54,108.3,5.1,3.52,22
+2026-M098-ESP-BEL,98,2026-07-10,Quarts de finale,False,False,BEL,Belgique,ESP,Espagne,1,2,Défaite,5,2,0.34,31.0,320,254,27,80,12,54,339,37,40,50,116.2,5.6,2.2,17
+2026-M098-ESP-BEL,98,2026-07-10,Quarts de finale,False,False,ESP,Espagne,BEL,Belgique,2,1,Victoire,17,8,2.2,61.6,693,625,36,159,21,250,206,23,37,71,114.6,5.3,0.34,5
+2026-M099-NOR-ENG,99,2026-07-11,Quarts de finale,True,False,ENG,Angleterre,NOR,Norvège,2,1,Victoire,14,7,1.64,47.4,653,593,40,121,21,174,304,51,42,58,140.8,5.5,0.87,13
+2026-M099-NOR-ENG,99,2026-07-11,Quarts de finale,True,False,NOR,Norvège,ENG,Angleterre,1,2,Défaite,13,4,0.87,44.2,582,504,23,100,18,144,324,56,33,67,148.9,6.2,1.64,14
+2026-M100-ARG-SUI,100,2026-07-11,Quarts de finale,True,False,ARG,Argentine,SUI,Suisse,3,1,Victoire,22,7,1.99,54.7,716,629,21,98,16,256,241,35,39,69,136.7,5.4,0.44,11
+2026-M100-ARG-SUI,100,2026-07-11,Quarts de finale,True,False,SUI,Suisse,ARG,Argentine,1,3,Défaite,11,5,0.44,37.0,476,404,34,99,22,130,367,47,43,76,138.0,5.5,1.99,22
+2026-M101-FRA-ESP,101,2026-07-14,Demi-finales,False,False,ESP,Espagne,FRA,France,2,0,Victoire,10,2,2.21,45.8,517,439,24,98,8,75,309,54,54,68,115.0,5.9,0.48,10
+2026-M101-FRA-ESP,101,2026-07-14,Demi-finales,False,False,FRA,France,ESP,Espagne,0,2,Défaite,10,3,0.48,46.8,496,417,32,111,22,117,298,47,51,77,114.0,6.1,2.21,10
+2026-M102-ENG-ARG,102,2026-07-15,Demi-finales,False,False,ENG,Angleterre,ARG,Argentine,1,2,Défaite,5,2,0.46,35.2,353,293,25,74,15,87,320,40,32,54,107.7,4.9,1.47,15
+2026-M102-ENG-ARG,102,2026-07-15,Demi-finales,False,False,ARG,Argentine,ENG,Angleterre,2,1,Victoire,15,5,1.47,56.5,610,549,26,115,20,230,188,39,39,55,106.6,5.4,0.46,5
+2026-M103-FRA-ENG,103,2026-07-18,Match pour la 3e place,False,False,ENG,Angleterre,FRA,France,6,4,Victoire,19,11,2.34,52.0,535,479,33,116,13,66,223,44,32,62,107.7,5.8,2.99,19
+2026-M103-FRA-ENG,103,2026-07-18,Match pour la 3e place,False,False,FRA,France,ENG,Angleterre,4,6,Défaite,19,9,2.99,41.5,453,412,36,105,8,176,335,75,30,59,107.3,6.1,2.34,19
+2026-M104-ESP-ARG,104,2026-07-19,Finale,True,False,ARG,Argentine,ESP,Espagne,0,1,Défaite,2,0,0.07,32.5,476,375,22,87,9,52,445,57,54,69,142.0,6.3,2.52,20
+2026-M104-ESP-ARG,104,2026-07-19,Finale,True,False,ESP,Espagne,ARG,Argentine,1,0,Victoire,20,12,2.52,60.2,878,789,34,182,24,251,300,39,56,95,148.0,6.5,0.07,2

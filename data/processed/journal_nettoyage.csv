@@ -1,0 +1,7 @@
+probleme,correction,lignes_concernees
+Joueurs ouzbeks classés au Ghana (Portugal - Ouzbékistan),Équipe corrigée en UZB,26 joueurs
+Même joueur écrit de deux façons,"Fusion par équipe + numéro de maillot : FRA_dembele = FRA_ousmane_dembele, MAR_ounahi = MAR_azzedine_ounahi, NED_crysencio = NED_crysencio_summerville",3 joueurs
+La durée du match n'est pas indiquée,Colonne « prolongation » déduite de la minute de la dernière action,9 matchs
+Vainqueur aux tirs au but manquant (Australie - Égypte),Déduit du tour suivant : Égypte,1 match
+"Deux nombres dans la même cellule, ex. « 16 (4) »",Séparés en deux colonnes,4 statistiques
+Le réseau liste aussi les couples de joueurs sans aucune passe,Lignes à 0 retirées,28214 lignes
